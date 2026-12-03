@@ -2269,3 +2269,6 @@
 [2026-12-03 09:07:31] [INFO] Topic selected: Effortless Casual Outfit Ideas for the Weekend
 [2026-12-03 09:07:31] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
 
+[2026-12-03 13:23:12] [INFO] Topic selected: how to dress elegantly on a budget
+[2026-12-03 13:23:12] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
