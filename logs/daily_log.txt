@@ -2302,3 +2302,6 @@
 [2026-12-05 19:15:14] [INFO] Topic selected: cute and comfortable airport outfit ideas
 [2026-12-05 19:15:14] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
 
+[2026-12-05 22:19:11] [INFO] Topic selected: chic office wear ideas for professional women
+[2026-12-05 22:19:11] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
