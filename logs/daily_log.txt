@@ -2356,3 +2356,6 @@
 [2026-12-09 16:45:36] [INFO] Topic selected: minimalist fashion: how to look expensive with less
 [2026-12-09 16:45:36] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
 
+[2026-12-09 22:30:59] [INFO] Topic selected: The Ultimate Guide to Building a Capsule Wardrobe
+[2026-12-09 22:30:59] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
