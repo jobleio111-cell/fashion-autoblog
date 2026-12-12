@@ -2395,3 +2395,6 @@
 [2026-12-12 07:44:16] [INFO] Topic selected: 10 Must-Have Wardrobe Essentials for Every Woman
 [2026-12-12 07:44:17] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
 
+[2026-12-12 10:08:20] [INFO] Topic selected: Chic Office Wear Ideas for Professional Women
+[2026-12-12 10:08:20] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
