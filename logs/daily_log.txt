@@ -2704,3 +2704,6 @@
 [2027-01-01 15:52:43] [INFO] Topic selected: how to dress elegantly on a budget
 [2027-01-01 15:52:43] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
 
+[2027-01-01 18:52:05] [INFO] Topic selected: Top 5 Denim Trends You Need to Try This Season
+[2027-01-01 18:52:05] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
