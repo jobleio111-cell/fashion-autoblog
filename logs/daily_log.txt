@@ -2713,3 +2713,6 @@
 [2027-01-02 00:45:10] [INFO] Topic selected: Street Style Fashion: How to Get the Look
 [2027-01-02 00:45:10] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
 
+[2027-01-02 10:24:53] [INFO] Topic selected: effortless casual outfit ideas for the weekend
+[2027-01-02 10:24:53] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
